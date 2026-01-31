@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\about unreal\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\iteminterface.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\about unreal\\getcheese\\intermediate\\build\\win64\\x64\\getcheeseeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\about unreal\\getcheese\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\getcheese\\definitions.getcheese.h",
+            "c:\\about unreal\\getcheese\\source\\getcheese\\public\\iteminterface.h",
+            "c:\\about unreal\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\iteminterface.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

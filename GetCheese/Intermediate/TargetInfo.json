@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "GetCheese",
+			"Path": "..\\Source\\GetCheese.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "GetCheeseEditor",
+			"Path": "..\\Source\\GetCheeseEditor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

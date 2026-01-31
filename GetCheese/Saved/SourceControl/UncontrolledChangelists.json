@@ -1,0 +1,48 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/About Unreal/GetCheese/Content/Maps/NewMap.umap",
+				"C:/About Unreal/GetCheese/Content/Blueprints/BP_AllGameMode.uasset",
+				"C:/About Unreal/GetCheese/Content/Blueprints/BP_CheeseHunter.uasset",
+				"C:/About Unreal/GetCheese/Content/Blueprints/BP_CheeseHunterController.uasset",
+				"C:/About Unreal/GetCheese/Content/Inputs/IA_Jump.uasset",
+				"C:/About Unreal/GetCheese/Content/Inputs/IA_Look.uasset",
+				"C:/About Unreal/GetCheese/Content/Inputs/IA_Move.uasset",
+				"C:/About Unreal/GetCheese/Content/Inputs/IMC_CheeseHunter.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_1001_Diffuse.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_1001_Glossiness.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_1001_Normal.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_1001_Specular.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_Body.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_nonPBR.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_nonPBR_Anim.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_nonPBR_PhysicsAsset.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Ch14_nonPBR_Skeleton.uasset",
+				"C:/About Unreal/GetCheese/Content/Animations/ABP_CheeseHunter.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/SK_CheeseHunter.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_Standing.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_WalkRun.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_TPose.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Slow_Run.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Slow_Run_PhysicsAsset.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Standing_Idle.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Standing_Idle_PhysicsAsset.uasset",
+				"C:/About Unreal/GetCheese/Content/Animations/BS_MM_WalkRun.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_Land.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Fall_B_Loop.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Fall_B_Loop_Anim.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Fall_B_Loop_PhysicsAsset.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Landing.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Landing_PhysicsAsset.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_FallLoop.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/MM_Jump.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Jumping.uasset",
+				"C:/About Unreal/GetCheese/Content/CheeseHunter/Jumping_PhysicsAsset.uasset"
+			]
+		}
+	]
+}
