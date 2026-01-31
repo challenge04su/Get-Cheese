@@ -14,7 +14,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #endif
 #define GETCHEESE_AllGameMode_generated_h
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_INCLASS_NO_PURE_DECLS \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAAllGameMode(); \
 	friend struct Z_Construct_UClass_AAllGameMode_Statics; \
@@ -23,7 +23,7 @@ public: \
 	DECLARE_SERIALIZER(AAllGameMode)
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_ENHANCED_CONSTRUCTORS \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	AAllGameMode(AAllGameMode&&); \
@@ -35,12 +35,12 @@ public: \
 	NO_API virtual ~AAllGameMode();
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_7_PROLOG
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_GENERATED_BODY \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_7_PROLOG
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_INCLASS_NO_PURE_DECLS \
-	FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_ENHANCED_CONSTRUCTORS \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_INCLASS_NO_PURE_DECLS \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h_10_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -48,7 +48,7 @@ PRAGMA_ENABLE_DEPRECATION_WARNINGS
 template<> GETCHEESE_API UClass* StaticClass<class AAllGameMode>();
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_About_Unreal_GetCheese_Source_GetCheese_Public_AllGameMode_h
+#define CURRENT_FILE_ID FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_AllGameMode_h
 
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

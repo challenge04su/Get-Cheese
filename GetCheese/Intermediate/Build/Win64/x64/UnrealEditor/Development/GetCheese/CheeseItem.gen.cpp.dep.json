@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\cheeseitem.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\x64\\getcheeseeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\getcheese\\definitions.getcheese.h",
+            "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\cheeseitem.h",
+            "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\baseitem.h",
+            "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\iteminterface.h",
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\iteminterface.generated.h",
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\baseitem.generated.h",
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\cheeseitem.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

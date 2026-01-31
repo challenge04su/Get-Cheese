@@ -45,13 +45,37 @@
     <ClCompile Include="..\..\Source\GetCheese\Private\AllGameMode.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\BaseItem.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\BigCheeseItem.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\BombCheeseItem.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Private\CheeseHunter.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Private\CheeseHunterController.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\CheeseItem.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Private\ItemInterface.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\ItemSpawnRow.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\SmallCheeseItem.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\SpawnVolume.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\SpoiledCheeseItem.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
     <Filter Include="Source\GetCheese\Public">
@@ -60,13 +84,37 @@
     <ClCompile Include="..\..\Source\GetCheese\Public\AllGameMode.h">
       <Filter>Source\GetCheese\Public</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\BaseItem.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\BigCheeseItem.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\BombCheeseItem.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Public\CheeseHunter.h">
       <Filter>Source\GetCheese\Public</Filter>
     </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Public\CheeseHunterController.h">
       <Filter>Source\GetCheese\Public</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\CheeseItem.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Public\ItemInterface.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\ItemSpawnRow.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\SmallCheeseItem.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\SpawnVolume.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\SpoiledCheeseItem.h">
       <Filter>Source\GetCheese\Public</Filter>
     </ClCompile>
   </ItemGroup>

@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\private\\itemspawnrow.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\x64\\getcheeseeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\getcheese\\definitions.getcheese.h",
+            "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\itemspawnrow.h",
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\itemspawnrow.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

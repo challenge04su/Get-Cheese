@@ -9,12 +9,20 @@
 #include "UObject/ScriptMacros.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
+class AActor;
+class UPrimitiveComponent;
+struct FHitResult;
 #ifdef GETCHEESE_ItemInterface_generated_h
 #error "ItemInterface.generated.h already included, missing '#pragma once' in ItemInterface.h"
 #endif
 #define GETCHEESE_ItemInterface_generated_h
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_ENHANCED_CONSTRUCTORS \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execOnItemEndOverlap); \
+	DECLARE_FUNCTION(execOnItemOverlap);
+
+
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_ENHANCED_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	GETCHEESE_API UItemInterface(const FObjectInitializer& ObjectInitializer = FObjectInitializer::Get()); \
 private: \
@@ -28,7 +36,7 @@ public: \
 	GETCHEESE_API virtual ~UItemInterface();
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_UINTERFACE_BODY() \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_UINTERFACE_BODY() \
 private: \
 	static void StaticRegisterNativesUItemInterface(); \
 	friend struct Z_Construct_UClass_UItemInterface_Statics; \
@@ -37,15 +45,15 @@ public: \
 	DECLARE_SERIALIZER(UItemInterface)
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_BODY \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_BODY \
 	PRAGMA_DISABLE_DEPRECATION_WARNINGS \
-	FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_UINTERFACE_BODY() \
-	FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_ENHANCED_CONSTRUCTORS \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_GENERATED_UINTERFACE_BODY() \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_ENHANCED_CONSTRUCTORS \
 private: \
 	PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_INCLASS_IINTERFACE_NO_PURE_DECLS \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_INCLASS_IINTERFACE_NO_PURE_DECLS \
 protected: \
 	virtual ~IItemInterface() {} \
 public: \
@@ -54,11 +62,12 @@ public: \
 	virtual UObject* _getUObject() const { return nullptr; }
 
 
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_7_PROLOG
-#define FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_15_GENERATED_BODY \
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_7_PROLOG
+#define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_15_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_INCLASS_IINTERFACE_NO_PURE_DECLS \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h_10_INCLASS_IINTERFACE_NO_PURE_DECLS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
@@ -66,7 +75,7 @@ PRAGMA_ENABLE_DEPRECATION_WARNINGS
 template<> GETCHEESE_API UClass* StaticClass<class UItemInterface>();
 
 #undef CURRENT_FILE_ID
-#define CURRENT_FILE_ID FID_About_Unreal_GetCheese_Source_GetCheese_Public_ItemInterface_h
+#define CURRENT_FILE_ID FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_ItemInterface_h
 
 
 PRAGMA_ENABLE_DEPRECATION_WARNINGS

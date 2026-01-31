@@ -1,8 +1,8 @@
 {
 	"SourceFiles": [
-		"C:\\About Unreal\\GetCheese\\Source\\GetCheese\\GetCheese.Build.cs",
-		"C:\\About Unreal\\GetCheese\\Source\\GetCheese.Target.cs",
-		"C:\\About Unreal\\GetCheese\\Source\\GetCheeseEditor.Target.cs"
+		"C:\\About git\\Get-Cheese\\GetCheese\\Source\\GetCheese\\GetCheese.Build.cs",
+		"C:\\About git\\Get-Cheese\\GetCheese\\Source\\GetCheese.Target.cs",
+		"C:\\About git\\Get-Cheese\\GetCheese\\Source\\GetCheeseEditor.Target.cs"
 	],
 	"EngineVersion": "5.5.4"
 }

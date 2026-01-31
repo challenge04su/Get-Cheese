@@ -111,14 +111,14 @@ ACheeseHunterController::~ACheeseHunterController() {}
 // End Class ACheeseHunterController
 
 // Begin Registration
-struct Z_CompiledInDeferFile_FID_About_Unreal_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics
+struct Z_CompiledInDeferFile_FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
 		{ Z_Construct_UClass_ACheeseHunterController, ACheeseHunterController::StaticClass, TEXT("ACheeseHunterController"), &Z_Registration_Info_UClass_ACheeseHunterController, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ACheeseHunterController), 789978729U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_About_Unreal_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_381014603(TEXT("/Script/GetCheese"),
-	Z_CompiledInDeferFile_FID_About_Unreal_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_About_Unreal_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics::ClassInfo),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_381014603(TEXT("/Script/GetCheese"),
+	Z_CompiledInDeferFile_FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunterController_h_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);
 // End Registration
