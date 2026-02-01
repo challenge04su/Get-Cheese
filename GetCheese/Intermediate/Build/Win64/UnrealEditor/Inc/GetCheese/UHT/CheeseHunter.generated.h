@@ -16,10 +16,12 @@ struct FInputActionValue;
 #define GETCHEESE_CheeseHunter_generated_h
 
 #define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunter_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execGetHealth); \
 	DECLARE_FUNCTION(execLook); \
 	DECLARE_FUNCTION(execStopJump); \
 	DECLARE_FUNCTION(execStartJump); \
-	DECLARE_FUNCTION(execMove);
+	DECLARE_FUNCTION(execMove); \
+	DECLARE_FUNCTION(execAddHealth);
 
 
 #define FID_About_git_Get_Cheese_GetCheese_Source_GetCheese_Public_CheeseHunter_h_15_INCLASS_NO_PURE_DECLS \

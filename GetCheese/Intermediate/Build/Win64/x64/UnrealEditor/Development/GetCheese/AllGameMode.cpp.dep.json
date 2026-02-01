@@ -26,7 +26,13 @@
             "c:\\program files\\epic games\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\character.generated.h",
             "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\cheesehunter.generated.h",
             "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\cheesehuntercontroller.h",
-            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\cheesehuntercontroller.generated.h"
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\cheesehuntercontroller.generated.h",
+            "c:\\about git\\get-cheese\\getcheese\\source\\getcheese\\public\\allgamestate.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamestate.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamestatebase.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamestatebase.generated.h",
+            "c:\\program files\\epic games\\ue_5.5\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamestate.generated.h",
+            "c:\\about git\\get-cheese\\getcheese\\intermediate\\build\\win64\\unrealeditor\\inc\\getcheese\\uht\\allgamestate.generated.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

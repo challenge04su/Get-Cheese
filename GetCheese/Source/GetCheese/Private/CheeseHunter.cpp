@@ -16,8 +16,10 @@ ACheeseHunter::ACheeseHunter()
     CameraComp = CreateDefaultSubobject<UCameraComponent>(TEXT("Camera"));
     CameraComp->SetupAttachment(SpringArmComp, USpringArmComponent::SocketName);
     CameraComp->bUsePawnControlRotation = false;
-}
 
+    MaxHealth = 50;
+    Health = 10;
+}
 
 
 
@@ -107,3 +109,39 @@ void ACheeseHunter::Look(const FInputActionValue& value)
     AddControllerYawInput(LookInput.X);
     AddControllerPitchInput(LookInput.Y);
 }
+
+int ACheeseHunter::GetHealth() const
+{
+    return Health;
+}
+
+void ACheeseHunter::AddHealth(int32 Amount)
+{
+    Health = FMath::Clamp(Health + Amount, -5, MaxHealth);
+    UE_LOG(LogTemp, Warning, TEXT("Health : %d"), Health);
+}
+
+float ACheeseHunter::TakeDamage(
+    float DamageAmount,
+    struct FDamageEvent const& DamageEvent,
+    AController* EventInstigator,
+    AActor* DamageCauser)
+{
+    float ActualDamage = Super::TakeDamage(DamageAmount, DamageEvent, EventInstigator, DamageCauser);
+
+    Health = FMath::Clamp(Health + DamageAmount, -5, MaxHealth);
+    UE_LOG(LogTemp, Warning, TEXT("Health decreased to: %d"), Health);
+
+    if (Health <= -5)
+    {
+        OnDeath();
+    }
+
+    return ActualDamage;
+}
+
+void ACheeseHunter::OnDeath()
+{
+
+}
+

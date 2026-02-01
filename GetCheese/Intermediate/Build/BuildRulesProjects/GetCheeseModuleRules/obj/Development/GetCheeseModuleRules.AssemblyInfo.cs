@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GetCheeseModuleRules")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Development")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f2a80cd87d6a71ad787f8645371270c1590bf2ed")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94e478dcebc6cee66e136ed9b193ce6a20f9cbd3")]
 [assembly: System.Reflection.AssemblyProductAttribute("GetCheeseModuleRules")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GetCheeseModuleRules")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

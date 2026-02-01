@@ -1,11 +1,12 @@
 #include "BombCheeseItem.h"
 #include "Components/SphereComponent.h"
+#include "Kismet/GameplayStatics.h"
 
 ABombCheeseItem::ABombCheeseItem()
 {
 	ExplosionDelay = 3.0f;
 	ExplosionRadius = 80.f;
-	PointValue = 0;
+	PointValue = -10;
 	ItemType = "BombCheese";
 
 	ExplosionCollision = CreateDefaultSubobject<USphereComponent>(TEXT("ExplosionCollision"));
@@ -28,7 +29,13 @@ void ABombCheeseItem::ActivateItem(AActor* Activator)
     {
         if (Actor && Actor->ActorHasTag("Player"))
         {
-            GEngine->AddOnScreenDebugMessage(-1, 2.0f, FColor::Red, FString::Printf(TEXT("Cheese : %d"), PointValue));
+            UGameplayStatics::ApplyDamage(
+                Actor,
+                PointValue,
+                nullptr,
+                this,
+                UDamageType::StaticClass()
+            );
         }
     }
 

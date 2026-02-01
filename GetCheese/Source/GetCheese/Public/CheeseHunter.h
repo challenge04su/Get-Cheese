@@ -17,6 +17,8 @@ class GETCHEESE_API ACheeseHunter : public ACharacter
 public:
 	ACheeseHunter();
 
+	UFUNCTION(BlueprintCallable, Category = "Health")
+	void AddHealth(int32 Amount);
 protected:
 	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
 	USpringArmComponent* SpringArmComp;
@@ -24,7 +26,12 @@ protected:
 	UCameraComponent* CameraComp;
 
 	virtual void SetupPlayerInputComponent(class UInputComponent* PlayerInputComponent) override;
-
+	virtual float TakeDamage(
+		float DamageAmount,
+		struct FDamageEvent const& DamageEvent,
+		AController* EventInstigator,
+		AActor* DamageCauser) override;
+		
 	UFUNCTION()
 	void Move(const FInputActionValue& value);
 	UFUNCTION()
@@ -33,4 +40,15 @@ protected:
 	void StopJump(const FInputActionValue& value);
 	UFUNCTION()
 	void Look(const FInputActionValue& value);
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Health")
+	int32 MaxHealth;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Health")
+	int32 Health;
+
+	UFUNCTION(BlueprintPure, Category = "Health")
+	int32 GetHealth() const;
+
+	void OnDeath();
+
 };

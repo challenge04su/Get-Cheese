@@ -1,4 +1,7 @@
 #include "CheeseItem.h"
+#include "CheeseHunter.h"
+#include "Engine/World.h"
+#include "AllGameState.h"
 
 ACheeseItem::ACheeseItem()
 {
@@ -10,7 +13,20 @@ void ACheeseItem::ActivateItem(AActor* Activator)
 {
 	if (Activator && Activator->ActorHasTag("Player"))
 	{
-		GEngine->AddOnScreenDebugMessage(-1, 2.0f, FColor::Green, FString::Printf(TEXT("Player get %d Cheese"), PointValue));
+		/*
+		if (ACheeseHunter* PlayerCharacter = Cast<ACheeseHunter>(Activator))
+		{
+			PlayerCharacter->AddHealth(PointValue);
+		}
+		*/
+		if (UWorld* World = GetWorld())
+		{
+			if (AAllGameState* GameState = World->GetGameState<AAllGameState>())
+			{
+				GameState->AddScore(PointValue);
+			}
+		}
+
 		DestroyItem();
 	}
 }

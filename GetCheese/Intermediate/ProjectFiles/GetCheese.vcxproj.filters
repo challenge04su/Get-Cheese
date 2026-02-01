@@ -45,6 +45,9 @@
     <ClCompile Include="..\..\Source\GetCheese\Private\AllGameMode.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Private\AllGameState.cpp">
+      <Filter>Source\GetCheese\Private</Filter>
+    </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Private\BaseItem.cpp">
       <Filter>Source\GetCheese\Private</Filter>
     </ClCompile>
@@ -82,6 +85,9 @@
       <UniqueIdentifier>{2E89373C-F054-3AD3-BF09-907999D56277}</UniqueIdentifier>
     </Filter>
     <ClCompile Include="..\..\Source\GetCheese\Public\AllGameMode.h">
+      <Filter>Source\GetCheese\Public</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\Source\GetCheese\Public\AllGameState.h">
       <Filter>Source\GetCheese\Public</Filter>
     </ClCompile>
     <ClCompile Include="..\..\Source\GetCheese\Public\BaseItem.h">
