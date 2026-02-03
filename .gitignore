@@ -73,3 +73,10 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Unreal generated folders (never commit)
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
