@@ -6,6 +6,7 @@
 
 class USpringArmComponent;
 class UCameraComponent;
+class UPointLightComponent;
 
 struct FInputActionValue;
 
@@ -50,5 +51,16 @@ protected:
 	int32 GetHealth() const;
 
 	void OnDeath();
+public:
+	void SetNightVisionActive(bool bIsActive);
 
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "ItemStatus")
+	bool bIsSpeedBoosted;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "ItemStatus")
+	bool bIsJumpBoosted;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "ItemStatus")
+	bool bIsNightEffectActive;
+
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Camera")
+	UPointLightComponent* PlayerLight;
 };

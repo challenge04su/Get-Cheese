@@ -3,6 +3,7 @@
 #include "GameFramework/SpringArmComponent.h"
 #include "EnhancedInputComponent.h"
 #include "CheeseHunterController.h"
+#include "Components/PointLightComponent.h"
 
 ACheeseHunter::ACheeseHunter()
 {
@@ -17,8 +18,21 @@ ACheeseHunter::ACheeseHunter()
     CameraComp->SetupAttachment(SpringArmComp, USpringArmComponent::SocketName);
     CameraComp->bUsePawnControlRotation = false;
 
+    PlayerLight = CreateDefaultSubobject<UPointLightComponent>(TEXT("PlayerLight"));
+    PlayerLight->SetupAttachment(RootComponent);
+    PlayerLight->SetRelativeLocation(FVector(0, 0, 100)); 
+    PlayerLight->Intensity = 80000.0f; 
+    PlayerLight->AttenuationRadius = 2500.0f; 
+    PlayerLight->SetLightColor(FColor::White);
+
     MaxHealth = 50;
     Health = 10;
+
+    bIsSpeedBoosted = false;
+    bIsJumpBoosted = false;
+    bIsNightEffectActive = false;
+
+    PlayerLight->SetVisibility(false);
 }
 
 
@@ -145,3 +159,18 @@ void ACheeseHunter::OnDeath()
 
 }
 
+void ACheeseHunter::SetNightVisionActive(bool bIsActive)
+{
+    bIsNightEffectActive = bIsActive;
+
+    PlayerLight->SetVisibility(bIsActive);
+
+    if (bIsActive)
+    {
+        UE_LOG(LogTemp, Warning, TEXT("Night Effect Active: Light ON! (I can see now)"));
+    }
+    else
+    {
+        UE_LOG(LogTemp, Warning, TEXT("Night Effect Ended: Light OFF!"));
+    }
+}

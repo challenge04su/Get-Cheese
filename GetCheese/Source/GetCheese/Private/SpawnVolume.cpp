@@ -2,6 +2,8 @@
 #include "Components/BoxComponent.h"
 #include "Engine/World.h"
 #include "GameFramework/Actor.h"
+#include "Engine/DataTable.h"
+#include "ItemSpawnRow.h"
 
 ASpawnVolume::ASpawnVolume()
 {
@@ -14,15 +16,43 @@ ASpawnVolume::ASpawnVolume()
 	SpawningBox->SetupAttachment(Scene);
 }
 
-void ASpawnVolume::SpawnRandomItem()
+AActor* ASpawnVolume::SpawnRandomItem(UDataTable* TargetTable, int32 WaveIdx)
 {
-    if (FItemSpawnRow* SelectedRow = GetRandomItem())
+    if (!TargetTable) return nullptr;
+
+    TArray<FItemSpawnRow*> AllRows;
+    TargetTable->GetAllRows(TEXT("SpawnContext"), AllRows);
+
+    if (AllRows.IsEmpty()) return nullptr;
+
+    float TotalChance = 0.0f;
+    for (const FItemSpawnRow* Row : AllRows)
     {
-        if (UClass* ActualClass = SelectedRow->ItemClass.Get())
+        if (Row && Row->WaveChances.IsValidIndex(WaveIdx))
         {
-            SpawnItem(ActualClass);
+            TotalChance += Row->WaveChances[WaveIdx];
         }
     }
+
+    const float RandValue = FMath::FRandRange(0.0f, TotalChance);
+    float AccumulateChance = 0.0f;
+
+    for (FItemSpawnRow* Row : AllRows)
+    {
+        if (Row && Row->WaveChances.IsValidIndex(WaveIdx))
+        {
+            AccumulateChance += Row->WaveChances[WaveIdx];
+            if (RandValue <= AccumulateChance)
+            {
+                if (UClass* ActualClass = Row->ItemClass.Get())
+                {
+                    return SpawnItem(ActualClass);
+                }
+            }
+        }
+    }
+
+    return nullptr;
 }
 
 FVector ASpawnVolume::GetRandomPointInVolume() const
@@ -37,7 +67,7 @@ FVector ASpawnVolume::GetRandomPointInVolume() const
     );
 }
 
-FItemSpawnRow* ASpawnVolume::GetRandomItem() const
+FItemSpawnRow* ASpawnVolume::GetRandomItem(int32 LevelIndex, int32 WaveIndex) const
 {
     if (!ItemDataTable)
     {
@@ -57,9 +87,9 @@ FItemSpawnRow* ASpawnVolume::GetRandomItem() const
     float TotalChance = 0.0f; 
     for (const FItemSpawnRow* Row : AllRows) 
     {
-        if (Row) 
+        if (Row && Row->WaveChances.IsValidIndex(WaveIndex))
         {
-            TotalChance += Row->SpawnChance; 
+            TotalChance += Row->WaveChances[WaveIndex];
         }
     }
 
@@ -68,27 +98,31 @@ FItemSpawnRow* ASpawnVolume::GetRandomItem() const
 
     for (FItemSpawnRow* Row : AllRows)
     {
-        AccumulateChance += Row->SpawnChance;
-        if (RandValue <= AccumulateChance)
+        if (Row && Row->WaveChances.IsValidIndex(WaveIndex))
         {
-            return Row;
+            AccumulateChance += Row->WaveChances[WaveIndex];
+            if (RandValue <= AccumulateChance)
+            {
+                return Row;
+            }
         }
     }
 
     return nullptr;
 }
 
-void ASpawnVolume::SpawnItem(TSubclassOf<AActor> ItemClass)
+AActor* ASpawnVolume::SpawnItem(TSubclassOf<AActor> ItemClass)
 {
     if (!ItemClass)
     {
-        return;
+        return nullptr;
     }
 
-    GetWorld()->SpawnActor<AActor>(
+    AActor* SpawnedActor = GetWorld()->SpawnActor<AActor>(
         ItemClass,
         GetRandomPointInVolume(),
         FRotator::ZeroRotator
     );
+    return SpawnedActor;
 }
 

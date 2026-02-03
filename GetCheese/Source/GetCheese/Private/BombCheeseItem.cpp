@@ -1,11 +1,14 @@
 #include "BombCheeseItem.h"
 #include "Components/SphereComponent.h"
 #include "Kismet/GameplayStatics.h"
+#include "CheeseHunter.h"
+#include "ALLGameInstance.h"
+
 
 ABombCheeseItem::ABombCheeseItem()
 {
 	ExplosionDelay = 3.0f;
-	ExplosionRadius = 80.f;
+	ExplosionRadius = 150.f;
 	PointValue = -10;
 	ItemType = "BombCheese";
 
@@ -29,13 +32,11 @@ void ABombCheeseItem::ActivateItem(AActor* Activator)
     {
         if (Actor && Actor->ActorHasTag("Player"))
         {
-            UGameplayStatics::ApplyDamage(
-                Actor,
-                PointValue,
-                nullptr,
-                this,
-                UDamageType::StaticClass()
-            );
+            UAllGameInstance* GI = Cast<UAllGameInstance>(GetGameInstance());
+            if (GI)
+            {
+                GI->ResetScore();
+            }
         }
     }
 

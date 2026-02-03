@@ -17,5 +17,20 @@ public:
     TSubclassOf<AActor> ItemClass;
 
     UPROPERTY(EditAnywhere, BlueprintReadWrite)
-    float SpawnChance;
+    TArray<float> WaveChances;
+};
+USTRUCT(BlueprintType)
+struct FLevelWaveConfig : public FTableRowBase
+{
+    GENERATED_BODY()
+
+public:
+    UPROPERTY(EditAnywhere, BlueprintReadWrite)
+    float WaveDuration;
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite)
+    int32 SpawnCount; 
+
+    UPROPERTY(EditAnywhere, BlueprintReadWrite)
+    FString WaveMessage;
 };

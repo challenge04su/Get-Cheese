@@ -23,11 +23,21 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Spawning")
 	UDataTable* ItemDataTable;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Spawn")
+	UDataTable* CheeseDataTable;
+	
+	
+
+	FItemSpawnRow* GetRandomItem(int32 LevelIndex, int32 WaveIndex) const;
+	AActor* SpawnItem(TSubclassOf <AActor> ItemClass);
+	FVector GetRandomPointInVolume() const;
 
 	UFUNCTION(BlueprintCallable, Category = "Spawning")
-	void SpawnRandomItem();
+	AActor* SpawnRandomItem(UDataTable* TargetTable, int32 WaveIdx);
 
-	FItemSpawnRow* GetRandomItem() const;
-	void SpawnItem(TSubclassOf <AActor> ItemClass);
-	FVector GetRandomPointInVolume() const;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Spawn")
+	int32 CheeseSpawnCount;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Spawn")
+	int32 ItemSpawnCount;
 };

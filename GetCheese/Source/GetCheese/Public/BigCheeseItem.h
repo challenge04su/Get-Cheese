@@ -11,7 +11,7 @@ class GETCHEESE_API ABigCheeseItem : public ACheeseItem
 	
 public:
 	ABigCheeseItem();
-
+	
 	virtual void ActivateItem(AActor* Activator) override;
 
 };
